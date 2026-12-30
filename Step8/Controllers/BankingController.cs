@@ -10,13 +10,13 @@ namespace Step8.Controllers
         [HttpGet("GetAccountBalance")]
         public IActionResult GetAccountBalance()
         {
-            var Authentication = HttpContext.User.Identity.IsAuthenticated;
+            var Authentication = HttpContext.User.Identity?.IsAuthenticated;
 
-            if (Authentication)
+            if (Authentication == true)
             {
                 return Ok(new
                 {
-                    AccountHolder = User.Identity.Name,
+                    AccountHolder = User.Identity?.Name,
                     AccountNumber = "XXXXXX123455",
                     Balance = 50000
                 });
