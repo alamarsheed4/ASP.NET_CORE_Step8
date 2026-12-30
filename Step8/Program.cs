@@ -34,7 +34,7 @@ app.Use((HttpContext context, RequestDelegate next) =>
         // Claims = userInfo
 
         var claims = new List<Claim>()
-        {
+        { 
             new Claim(ClaimTypes.Name, "Arsheed"),
             new Claim(ClaimTypes.HomePhone, "8432872394"),
             new Claim(ClaimTypes.Email, "arsheed.muz@gmail.com"),
